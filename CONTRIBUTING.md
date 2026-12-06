@@ -54,4 +54,4 @@ mise run demo:start  # production build with the NATS workers enabled
 ## Commits and pull requests
 
 - Commit messages and pull request titles follow [Conventional Commits](https://www.conventionalcommits.org).
-- All commits require a DCO sign-off (`git commit -s`).
+- All commits require a DCO sign-off (`git commit -s`), except release commits that the release GitHub App creates.
